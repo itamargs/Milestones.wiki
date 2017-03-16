@@ -1,4 +1,4 @@
-Inception / Planing
+## Inception / Planing
 
 0.)Details about the process or planned development method for project
 
