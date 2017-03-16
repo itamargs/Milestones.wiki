@@ -55,4 +55,5 @@ Lack of knowledge about the programming language which could cause a delayin the
 
 **7.)Coding Conventions:** HTML java script java 
 
-**8.)Main component:**
+**8.)Main component: 
+use case diagram : http://i.imgur.com/EgM2jUN.png
