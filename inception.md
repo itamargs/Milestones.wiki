@@ -1,6 +1,6 @@
 ## Inception / Planing
 
-0.)Details about the process or planned development method for project
+0.)Waterfall model : https://en.wikipedia.org/wiki/Waterfall_model
 
 1.) List of general (initial) characteristics of the product:
 
