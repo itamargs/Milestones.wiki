@@ -10,7 +10,7 @@
     
 <a href="url"><img src="https://scontent.fhfa2-1.fna.fbcdn.net/v/t1.0-9/10478153_4351755367393_1589768706514285067_n.jpg?oh=bc13a87d1f7aeb765274d00f6f78fedc&oe=5929795D" align="left" height="48" width="48" ></a>    * Yakir Amor
    
-<a href="url"><img src="https://scontent.fhfa2-1.fna.fbcdn.net/v/t1.0-9/539357_383222615041679_1115120190_n.jpg?oh=babb36148d0583cb4fc81f36bb973b57&oe=595B13FBF" align="left" height="48" width="48" ></a>    * Ido Zaken
+<a href="url"><img src="https://scontent.fhfa2-1.fna.fbcdn.net/v/t1.0-9/539357_383222615041679_1115120190_n.jpg?oh=babb36148d0583cb4fc81f36bb973b57&oe=595B13FB" align="left" height="48" width="48" ></a>    * Ido Zaken
 
 **Team variance:**
 
