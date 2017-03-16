@@ -14,5 +14,6 @@
 <br>
 **Team variance:**
 
+
 The team contains five students from Azrieli – jce, the team members comes from all around of Israel (Jerusalem, Malot, Moshav Naham  and Nitzan). Each member of the team have different political opinion. In the team we have religious and seculars, marrieds and singles. All of the team members after IDF service.
 
