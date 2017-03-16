@@ -12,6 +12,7 @@
 <a href="url"><img src="https://scontent.fhfa2-1.fna.fbcdn.net/v/t1.0-9/539357_383222615041679_1115120190_n.jpg?oh=babb36148d0583cb4fc81f36bb973b57&oe=595B13FB" align="left" height="48" width="48" ></a>    * Ido Zaken
 
 <br>
+
 **Team variance:**
 
 <br>
