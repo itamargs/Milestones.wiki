@@ -32,3 +32,6 @@ As a team we join together as 5 individuals who want to work on this project, as
 <br>  
 
 **Communication:**
+
+We discuss development at our [gitter](https://gitter.im/jce-il/Milestones) channel <br>
+Please post suggestions and bug report as issues. 
