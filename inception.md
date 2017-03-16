@@ -19,9 +19,9 @@
 *graphic interface for allowing the user knowing how much time he have for getting the scholarship.
 
 
-The core functions of the application is the time managments system with option to the superviser to approve the records.
+_The core functions of the application is the time managments system with option to the superviser to approve the records._
 
-Other features are extra.
+_Other features are extra._
 
 
 **2.)Planning and preliminary assessment:**
