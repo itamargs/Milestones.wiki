@@ -19,6 +19,6 @@ The team contains five students from Azrieli – jce, the team members comes fro
 
 **Customer:**
 
-**team values:**
+**Team values:**
 
-**communication:**
+**Communication:**
