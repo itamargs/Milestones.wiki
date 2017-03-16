@@ -3,6 +3,17 @@
 0.) We will use the Waterfall model development method : https://en.wikipedia.org/wiki/Waterfall_model
 
 1.) List of general (initial) characteristics of the product:
+*Data management system for the social activity of the students/discharged soldiers (A.K.A users)
+*the users can record their activity independently
+*the supervisor will have to approve the user's records
+ *the users can upload Credentials for reserve service and etc.
+*the system will allow the users a convenient way to send they documents to the NII.
+*mobile application
+*graphic interface for allowing the user knowing how much time he have for getting the scholarship.
+
+The core functions of the application is the time managments system with option to the superviser to approve the records.
+Other features are extra.
+
 
 2.)Planning and preliminary assessment:
 
