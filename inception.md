@@ -1,8 +1,8 @@
 ## Inception / Planing
 
-0.) We will use the Waterfall model development method : https://en.wikipedia.org/wiki/Waterfall_model
+**0.) We will use the Waterfall model development method : https://en.wikipedia.org/wiki/Waterfall_model**
 
-1.) List of general (initial) characteristics of the product:
+**1.) List of general (initial) characteristics of the product:**
 
 *Data management system for the social activity of the students/discharged soldiers (A.K.A users)
 
@@ -24,17 +24,17 @@ The core functions of the application is the time managments system with option 
 Other features are extra.
 
 
-2.)Planning and preliminary assessment:
+**2.)Planning and preliminary assessment:**
 
-3.)Risk Management :
+**3.)Risk Management :**
 Lack of knowledge about the programming language which could cause a delayin the project schedule
 
-4.)development enviroment: ...
+**4.)development enviroment: ...**
 
-5:)Product distribution : Heroku / Firebase
+**5:)Product distribution :** Heroku / Firebase
 
-6.)Product sharing : https://github.com/itamargs/Milestones
+**6.)Product sharing :** https://github.com/itamargs/Milestones
 
-7.)Coding Conventions: HTML java script java 
+**7.)Coding Conventions:** HTML java script java 
 
-8.)Main component:
+**8.)Main component:**
