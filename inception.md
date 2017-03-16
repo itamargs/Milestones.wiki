@@ -4,7 +4,7 @@
 
 **1.) List of general (initial) characteristics of the product:**
 
-*1. Data management system for the social activity of the students/discharged soldiers (A.K.A users)
+*Data management system for the social activity of the students/discharged soldiers (A.K.A users)
 
 *the users can record their activity independently
 
