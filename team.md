@@ -23,4 +23,12 @@ The team contains five students from Azrieli – jce, the team members comes fro
 
 **Team values:**
 
+1. Listening to each other with an open mind. <br> 
+2. Sharing knowledge, information and experience between each other. <br>
+3. Taking key decisions based on reasoning not rank. <br>
+4. Striving for constant improvement. <br>
+
+As a team we join together as 5 individuals who want to work on this project, as it help solve a problem we all <br> experienced, this made us passionate on working with this organization to help solve and improve for the people to come.
+<br>  
+
 **Communication:**
