@@ -47,13 +47,13 @@ Overall code check and implication of the program. -2 weeks
 **3.)Risk Management :**
 Lack of knowledge about the programming language which could cause a delayin the project schedule
 
-**4.)development enviroment: ** AngularJS, VScode.
+**4.)development enviroment :** AngularJS, VScode.
 
-**5:)Product distribution :** Heroku / Firebase
+**5.)Product distribution :** Heroku / Firebase
 
 **6.)Product sharing :** https://github.com/itamargs/Milestones
 
 **7.)Coding Conventions:** HTML java script java 
 
-**8.)Main component: 
+**8.)Main component :**
 use case diagram : http://i.imgur.com/EgM2jUN.png
