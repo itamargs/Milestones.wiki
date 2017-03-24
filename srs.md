@@ -1,3 +1,7 @@
+SRS External Document:
+
+[SRS](https://github.com/itamargs/Milestones/blob/master/SRS.pdf)
+
 הצעת פרוייקט
 
 המערכת שתפותח היא אפליקציה שנועדה לשרת את עמותת ציוני דרך, האפליקציה בעלת שני תפקידים:
