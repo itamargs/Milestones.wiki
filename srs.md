@@ -1,6 +1,6 @@
 SRS External Document:
 
-[SRS](https://github.com/itamargs/Milestones/blob/master/SRS.pdf)
+[SRS](https://github.com/itamargs/Milestones/blob/master/srs.pdf)
 
 הצעת פרוייקט
 
