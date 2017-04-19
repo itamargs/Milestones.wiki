@@ -46,17 +46,28 @@ Overall code check and implication of the program. -2 weeks
 
 **3.)Risk Management :**
 (a) **risk:** Lack of knowledge about the programming language which could cause a delay in the project schedule.
+
     **solution:** separating the assignments so each member will know the extra knowledge needed for his part in the 
+
     application. 
 (b) **risk:** failure in design which cause unexpected result and extra code corrections later
+
     **solution:** careful planning in the design stage. no code writing before final design.
+
 (c) **risk**: Lack of communication between team members.
+
     **solution**: Scheduling mutual team working time each week will add extra value over the "electronic" communication.
+
 (d) **risk**: Product not meets client requirements. 
+
     **soulution:** Scheduling  monthly (or every 3 weeks) update time with the client in addition to the initial meeting.
+
 (e) **risk:** Sudden growth in requirements
+
     **solution:** anticipating the worst-case and heaviest-use scenarios in the designing stage.
+
 (f) **risk:** adding extra features which eventually will make the project last longer than expceted.
+
     **solution:** don't "getting over the head". add only must have features.
 
 **4.)development enviroment :** AngularJS, VScode.
