@@ -56,7 +56,8 @@ Overall code check and implication of the program. -2 weeks
     **soulution:** Scheduling  monthly (or every 3 weeks) update time with the client in addition to the initial meeting.
 (e) **risk:** Sudden growth in requirements
     **solution:** anticipating the worst-case and heaviest-use scenarios in the designing stage.
-(f) **risk:** adding extra feachers which 
+(f) **risk:** adding extra features which eventually will make the project last longer than expceted.
+    **solution:** don't "getting over the head". add only must have features.
 
 **4.)development enviroment :** AngularJS, VScode.
 
