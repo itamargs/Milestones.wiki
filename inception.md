@@ -48,7 +48,7 @@ Overall code check and implication of the program. -2 weeks
 
 (a) **risk:** Lack of knowledge about the programming language which could cause a delay in the project schedule.
 
-    **solution:** separating the assignments so each member will know the extra knowledge needed for his part in the 
+**solution:** separating the assignments so each member will know the extra knowledge needed for his part in the 
 
     application. 
 (b) **risk:** failure in design which cause unexpected result and extra code corrections later
