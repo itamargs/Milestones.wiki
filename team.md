@@ -1,5 +1,6 @@
 **Team members:**
 
+[logo]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 2"
 
 <a href="url"><img src="https://scontent.fhfa2-1.fna.fbcdn.net/v/t1.0-9/10482580_831832076827236_5753811816784091483_n.jpg?oh=328434e7d2fd19ef96b9d487792feb35&oe=59608EB5" align="left" height="48" width="48" ></a>    * Aviel Shmaryahu
 
