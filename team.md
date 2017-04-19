@@ -6,7 +6,6 @@
   <dt>Aviel Samaryahu</dt>
   <dd>gender: male, age:29, address: Jerusalem, relationship status: single..</dd> 
 </dl>
-bla bla bla
 
 
 <a href="url"><img src="https://scontent.fhfa2-1.fna.fbcdn.net/v/t1.0-1/c5.0.191.191/1901386_10203230561034782_114057284_n.jpg?oh=83c450aea754a60dd72a4b9c95d0d1b2&oe=592E61A1" align="left" height="48" width="48" ></a>     **Amos Dabush:**
