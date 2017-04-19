@@ -69,7 +69,7 @@ Overall code check and implication of the program. -2 weeks
 
 (f) **risk:** adding extra features which eventually will make the project last longer than expceted.
 
-    **solution:** don't "getting over the head". add only must have features.
+**solution:** don't "getting over the head". add only must have features.
 
 **4.)development enviroment :** AngularJS, VScode.
 
