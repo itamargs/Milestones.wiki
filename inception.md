@@ -51,6 +51,7 @@ Overall code check and implication of the program. -2 weeks
 **solution:** separating the assignments so each member will know the extra knowledge needed for his part in the 
 
 application. 
+
 (b) **risk:** failure in design which cause unexpected result and extra code corrections later
 
 **solution:** careful planning in the design stage. no code writing before final design.
