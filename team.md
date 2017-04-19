@@ -11,7 +11,7 @@ bla bla bla
 
 <a href="url"><img src="https://scontent.fhfa2-1.fna.fbcdn.net/v/t31.0-8/10264180_10152325595076505_6907192857147169894_o.jpg?oh=75c3e6caf8fafed12e8aba05b66a2cd3&oe=595C9EBF" align="left" height="48" width="48" ></a>     **Itamar Goldstein:**
 
-bla bla bla
+about: gender: male, age:29, address: Jerusalem, relationship status: single.
 
 <a href="url"><img src="https://scontent.fhfa2-1.fna.fbcdn.net/v/t1.0-9/10478153_4351755367393_1589768706514285067_n.jpg?oh=bc13a87d1f7aeb765274d00f6f78fedc&oe=5929795D" align="left" height="48" width="48" ></a>     **Yakir Amor:**
 
