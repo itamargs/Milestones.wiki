@@ -5,15 +5,15 @@
 bla bla bla
 
 
-<a href="url"><img src="https://scontent.fhfa2-1.fna.fbcdn.net/v/t1.0-1/c5.0.191.191/1901386_10203230561034782_114057284_n.jpg?oh=83c450aea754a60dd72a4b9c95d0d1b2&oe=592E61A1" align="left" height="48" width="48" ></a>     Amos Dabush
+<a href="url"><img src="https://scontent.fhfa2-1.fna.fbcdn.net/v/t1.0-1/c5.0.191.191/1901386_10203230561034782_114057284_n.jpg?oh=83c450aea754a60dd72a4b9c95d0d1b2&oe=592E61A1" align="left" height="48" width="48" ></a>     **Amos Dabush**
 
 bla bla bla
 
-<a href="url"><img src="https://scontent.fhfa2-1.fna.fbcdn.net/v/t31.0-8/10264180_10152325595076505_6907192857147169894_o.jpg?oh=75c3e6caf8fafed12e8aba05b66a2cd3&oe=595C9EBF" align="left" height="48" width="48" ></a>     Itamar Goldstein
+<a href="url"><img src="https://scontent.fhfa2-1.fna.fbcdn.net/v/t31.0-8/10264180_10152325595076505_6907192857147169894_o.jpg?oh=75c3e6caf8fafed12e8aba05b66a2cd3&oe=595C9EBF" align="left" height="48" width="48" ></a>     **Itamar Goldstein**
 
 bla bla bla
 
-<a href="url"><img src="https://scontent.fhfa2-1.fna.fbcdn.net/v/t1.0-9/10478153_4351755367393_1589768706514285067_n.jpg?oh=bc13a87d1f7aeb765274d00f6f78fedc&oe=5929795D" align="left" height="48" width="48" ></a>     Yakir Amor
+<a href="url"><img src="https://scontent.fhfa2-1.fna.fbcdn.net/v/t1.0-9/10478153_4351755367393_1589768706514285067_n.jpg?oh=bc13a87d1f7aeb765274d00f6f78fedc&oe=5929795D" align="left" height="48" width="48" ></a>     **Yakir Amor**
 
 bla bla bla
 
