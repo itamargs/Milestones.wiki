@@ -4,7 +4,7 @@
 
 <dl>
   <dt>Aviel Shmaryahu</dt>
-  <dd>gender: male || age: 26 | address: Naham | relationship status: single  </dd> 
+  <dd>gender: male | age: 26 | address: Naham | relationship status: single  </dd> 
 </dl>
 
 
@@ -12,28 +12,28 @@
 
 <dl>
   <dt>Amos Dabush</dt>
-  <dd>gender: male | age: 26 | address: Naham | relationship status: single  </dd> 
+  <dd>gender: male | age: 26 | address: Jerusalem | relationship status: single  </dd> 
 </dl>
 
 <a href="url"><img src="https://scontent.fhfa2-1.fna.fbcdn.net/v/t31.0-8/10264180_10152325595076505_6907192857147169894_o.jpg?oh=75c3e6caf8fafed12e8aba05b66a2cd3&oe=595C9EBF" align="left" height="48" width="48" ></a>     
 
 <dl>
   <dt>Itamar Goldstein</dt>
-  <dd>gender: male | age: 26 | address: Naham | relationship status: single  </dd> 
+  <dd>gender: male | age: 29 | address: Nitzan | relationship status: single  </dd> 
 </dl>
 
 <a href="url"><img src="https://scontent.fhfa2-1.fna.fbcdn.net/v/t1.0-9/10478153_4351755367393_1589768706514285067_n.jpg?oh=bc13a87d1f7aeb765274d00f6f78fedc&oe=5929795D" align="left" height="48" width="48" ></a>     
 
 <dl>
   <dt>Yakir Amor</dt>
-  <dd>gender: male | age: 26 | address: Naham | relationship status: single  </dd> 
+  <dd>gender: male | age: 25 | address: Maalot Tarshicha | relationship status: 404 Not Found  </dd> 
 </dl>
 
 <a href="url"><img src="https://scontent.fhfa2-1.fna.fbcdn.net/v/t1.0-9/539357_383222615041679_1115120190_n.jpg?oh=babb36148d0583cb4fc81f36bb973b57&oe=595B13FB" align="left" height="48" width="48" ></a>    
 
 <dl>
   <dt>Ido Zaken</dt>
-  <dd>gender: male | age: 26 | address: Naham | relationship status: single  </dd> 
+  <dd>gender: male | age: 31 | address: Jerusalem | relationship status: Married  </dd> 
 </dl>
 
 <br>
