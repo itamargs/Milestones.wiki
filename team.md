@@ -12,6 +12,7 @@
 <a href="url"><img src="https://scontent.fhfa2-1.fna.fbcdn.net/v/t1.0-9/539357_383222615041679_1115120190_n.jpg?oh=babb36148d0583cb4fc81f36bb973b57&oe=595B13FB" align="left" height="48" width="48" ></a>    * Ido Zaken
 <br>
 
+
 **Team Diversity:**
 
 The team contains five students from Azrieli – jce, the team members comes from all around of Israel (Jerusalem, Malot, Moshav Naham  and Nitzan). Each member of the team have different political opinion. In the team we have religious and seculars, marrieds and singles. All of the team members after IDF service.
