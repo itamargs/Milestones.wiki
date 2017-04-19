@@ -4,7 +4,7 @@
 
 <dl>
   <dt>Aviel Shmaryahu</dt>
-  <dd>gender: male | age: 26 | address: Naham | relationship status: single  </dd> 
+  <dd>gender: male || age: 26 | address: Naham | relationship status: single  </dd> 
 </dl>
 
 
