@@ -19,9 +19,13 @@
 
 The team contains five students from Azrieli – jce, the team members comes from all around of Israel (Jerusalem, Malot, Moshav Naham  and Nitzan). Each member of the team have different political opinion. In the team we have religious and seculars, marrieds and singles. All of the team members after IDF service.
 
+---
+
 **Client:**
 
 "Zionei Derech" organization.
+
+---
 
 **Team values:**
 
@@ -32,6 +36,8 @@ The team contains five students from Azrieli – jce, the team members comes fro
 
 As a team we join together as 5 individuals who want to work on this project, as it help solve a problem we all experienced, this made us passionate on working with this organization to help solve and improve for the people to come.
 <br>  
+
+---
 
 **Communication:**
 
