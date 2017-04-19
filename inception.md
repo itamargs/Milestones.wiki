@@ -7,6 +7,10 @@
 **0.) We will use the Waterfall model development method :
  https://en.wikipedia.org/wiki/Waterfall_model**
 
+
+---
+
+
 **1.) List of general (initial) characteristics of the product:**
 
 *Data management system for the social activity of the students/discharged soldiers (A.K.A users)
