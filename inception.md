@@ -53,19 +53,19 @@ Overall code check and implication of the program. -2 weeks
     application. 
 (b) **risk:** failure in design which cause unexpected result and extra code corrections later
 
-    **solution:** careful planning in the design stage. no code writing before final design.
+**solution:** careful planning in the design stage. no code writing before final design.
 
 (c) **risk**: Lack of communication between team members.
 
-    **solution**: Scheduling mutual team working time each week will add extra value over the "electronic" communication.
+**solution**: Scheduling mutual team working time each week will add extra value over the "electronic" communication.
 
 (d) **risk**: Product not meets client requirements. 
 
-    **soulution:** Scheduling  monthly (or every 3 weeks) update time with the client in addition to the initial meeting.
+**soulution:** Scheduling  monthly (or every 3 weeks) update time with the client in addition to the initial meeting.
 
 (e) **risk:** Sudden growth in requirements
 
-    **solution:** anticipating the worst-case and heaviest-use scenarios in the designing stage.
+**solution:** anticipating the worst-case and heaviest-use scenarios in the designing stage.
 
 (f) **risk:** adding extra features which eventually will make the project last longer than expceted.
 
