@@ -6,8 +6,8 @@ Moreover, This system allows to the project manager to follow after the work hou
 *The project manager will recieve your request to open an acount and after that he’ll verify that you belong to the program. Then, you will be able to enter the system.
 
 **General use:** Enter an username and password and then press "login".
-                 Options: Hours report, Documents, Messages.
-                       **"Hours report":** viewing hours and options to add or to remove and edit of hours.
-                       **"Documents":** viewing documents and options to print/send, add or remove files.
-                       **"Messages":** viewing messages that were sent from the project mansger.
+                 <br>Options: Hours report, Documents, Messages.
+                 <br>  **"Hours report":** viewing hours and options to add or to remove and edit of hours.
+                 <br>  **"Documents":** viewing documents and options to print/send, add or remove files.
+                 <br>  **"Messages":** viewing messages that were sent from the project mansger.
 To log out, press on "logout".
