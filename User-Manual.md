@@ -1,4 +1,4 @@
-**<p align=center> ## General information: </p>**
+**<p align=center> # General information: </p>**
 The “Milestones” is a web app that allows to the users to fill their work hours every day and this app makes it easier for them to follow after their work hours. In Addition, the users can upload relevant files for their program.
 Moreover, This system allows to the project manager to follow after the work hours of every user, to upload files for him/her and send them messages.
 <br><br><br>
