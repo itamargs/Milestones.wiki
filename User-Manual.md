@@ -11,5 +11,5 @@ You should enter to the following address: www.####.co.il , then press on "regis
 Enter an username and password and then press "login". <br>
 **"Hours report":** viewing hours and options to add or to remove and edit of hours. <br>
 **"Documents":** viewing documents and options to print/send, add or remove files. <br>
-**-"Messages":** viewing messages that were sent from the project mansger. <br><br>
+**"Messages":** viewing messages that were sent from the project mansger. <br><br>
 To log out, press on "logout".
