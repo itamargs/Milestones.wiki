@@ -26,7 +26,8 @@
 ### Class Diagrams
 ![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/classDiagram.jpg)
 
-### Behaviour : Sequence and/or State Diagrams
+### Sequence Diagrams
+![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/sequnceDiagram.png)
 
 ### Persistence
 
