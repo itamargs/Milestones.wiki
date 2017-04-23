@@ -1,7 +1,7 @@
 # SDS - Software Design Specification
 
 ## Introduction Document Goals
-* The purpose for this Document is to have a view for the architecture of our system.
+* The purpose for this Document is to have a view of the architecture of our system.
 * In this Document will show (using uml diagrams) each component of the system and there interaction.
 * this Document is for internal use of the team. 
 * [SRS](https://github.com/itamargs/Milestones/blob/master/srs.pdf) on which we design our system.
