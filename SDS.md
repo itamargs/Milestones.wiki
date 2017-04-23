@@ -7,7 +7,13 @@
 * [SRS](https://github.com/itamargs/Milestones/blob/master/srs.pdf) on which we design our system.
 * In Summary will show uml diagrams of each part of the system and how each part ar connected and interact with each other.
 ### Main Product Features & Capabilities
-
+|   | Feature              | Risk   | Description                                     |
+|---|:--------------------:|:------:|-------------------------------------------------|
+| 1 | UserCreation         | Low    | Admin Create New User Ticket                    | 
+| 2 | Upload PayCheack img | High   | User can Upload his PayCheack img for later use |
+| 3 | progression Track      | Medium | Give the user and Admin the ability to track there total hours progress |
+| 4 | bitoah-laomy form generate | High | will give 'released soldier' users the ability to generate the necessary forms to send to bitoah-laomy| 
+| 5 | Msg system | Low | allow the Admin to send individual/global msg to the users|
 ## Related Documentation
 - [Risk Management](./inception#risk-management)
 - [[user manual]]
