@@ -34,6 +34,8 @@
 ### Non-functional Requirements
 
 #### Security
+* the system is closed meaning only the Admin can Create new Users.
+* the system use Login to enter your personal account.  
 
 ### Initial Test Plan (optional)
 
