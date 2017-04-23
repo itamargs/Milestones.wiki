@@ -27,7 +27,7 @@
 ![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/classDiagram.jpg)
 
 ### Sequence Diagrams
-![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/SequnceDiagram.png)
+![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/SequenceDiagram.png)
 
 ### Persistence
 
