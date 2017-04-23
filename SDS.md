@@ -23,9 +23,8 @@
 ## UML Modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 
-### Deployment Diagrams
-
-### CRC Cards & Class Diagrams
+### Class Diagrams
+![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/classDiagram.jpg)
 
 ### Behaviour : Sequence and/or State Diagrams
 
