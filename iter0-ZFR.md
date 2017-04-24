@@ -8,11 +8,11 @@
 * To be prepare to the next iteration.
 
 ## Team Roles
-**Aviel Shmaryahu:** Scrum Master - Responsible for monitoring the product development process, ensuring that the development processes are performed as required.
-**Yakir Amor:** Responsible for the database.
-**Amos Sabush:** Responsible for the software development.
-**Itamar Goldshtein:** Responsible for the server side development and QA/testing.
-**Ido Zaken:** Responsible for research and design.
+**Aviel Shmaryahu:** Scrum Master - Responsible for monitoring the product development process, ensuring that the development processes are performed as required. <br>
+**Yakir Amor:** Responsible for the database. <br>
+**Amos Sabush:** Responsible for the software development. <br>
+**Itamar Goldshtein:** Responsible for the server side development and QA/testing. <br>
+**Ido Zaken:** Responsible for research and design. <br>
 
 ## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and [boards](https://github.com/itamargs/Milestones/projects/1)
