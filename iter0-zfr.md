@@ -13,7 +13,7 @@
 ## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and [boards](https://github.com/itamargs/Milestones/projects/1)
 #### Total Estimation
-#### Prototype main screen
+### Prototype main screen
 ![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/prototype.jpg)
 
 ## Sequence diagram
