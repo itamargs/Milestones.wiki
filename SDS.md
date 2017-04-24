@@ -31,6 +31,7 @@
 
 ### Persistence
 
+
 ### Non-functional Requirements
 
 #### Security
@@ -38,5 +39,5 @@
 * the system use Login to enter your personal account.  
 
 ### Initial Test Plan (optional)
-
-### Wireframes
+* build a rough data-base with pre-entered test object to test the integration with the system.
+* after having a skeleton-struct of the web, test uploading and running from the server.
