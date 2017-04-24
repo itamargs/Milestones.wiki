@@ -1,16 +1,22 @@
 # Iteration 0 - Zero Feature Release
 
 ## Iteration Goals
+* To realize how to work with the development inviromet and start with it.
+* To learn about database and how we implemet it.
+* To divide tasks between the team members.
+* To create user stories and show diagrams so that we can see and implement the functionality of the system.
+* To be prepare to the next iteration.
 
 ## Team Roles
 
+
 ## Task Management
-#### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
+#### links to [issues](../milestones/Iteration0%20-%20ZFR) and [boards](https://github.com/itamargs/Milestones/projects/1)
 #### Total Estimation
 #### Screen shots
 
 ## Documentation
-Relevant docs. diagrams
+![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/SequenceDiagram1.jpg)
 
 ## Meeting Summaries
 
