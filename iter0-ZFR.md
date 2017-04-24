@@ -48,9 +48,9 @@
 * Logout successfully from the system.
 
 ## Meeting Summaries
+This meeting we distribute team members Roles, opened Progression board to track the project tasks.
 
 ## Retrospective
-
-### Process, Methods & Tools
+No Retrospective first iteration.
 
 ## Next [Iter1-MVP](https://github.com/itamargs/Milestones/wiki/Iter1-MVP) Planning
