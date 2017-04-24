@@ -14,13 +14,13 @@
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and [boards](https://github.com/itamargs/Milestones/projects/1)
 #### Total Estimation
 #### Prototype main screen
-<p align=center> ![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/prototype.jpg) </p>
+![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/prototype.jpg)
 
 ## Sequence diagram
 ![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/SequenceDiagram1.jpg)
 
 ## User stories
-# Admin:
+### Admin:
 * Login successfully to the system.
 * Change personal details.
 * Create a new user.
@@ -29,7 +29,7 @@
 * Send messages to specific user or to all users.
 * Logout successfully from the system.
 
-# User:
+### User:
 * Login successfully to the system.
 * Change personal details.
 * Viewing hours report.
