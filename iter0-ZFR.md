@@ -11,7 +11,7 @@
 **Aviel Shmaryahu:** Scrum Master - Responsible for monitoring the product development process, ensuring that the development processes are performed as required. <br>
 **Yakir Amor:** Responsible for the database. <br>
 **Amos Sabush:** Responsible for the software development. <br>
-**Itamar Goldshtein:** Responsible for the server side development and QA/testing. <br>
+**Itamar Goldstein:** Responsible for the server side development and QA/testing. <br>
 **Ido Zaken:** Responsible for research and design. <br>
 
 ## Task Management
