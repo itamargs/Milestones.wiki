@@ -21,7 +21,7 @@
 ## Sequence Diagram
 ![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/SequenceDiagram1.jpg)
 
-## User stories
+## User Stories
 ### Admin:
 * Login successfully to the system.
 * Change personal details.
