@@ -29,10 +29,8 @@
 ### Sequence Diagrams
 ![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/SequenceDiagram1.jpg)
 
-### DataBase Diagram
+### DataBase Diagram / Persistence
 ![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/DB-Diagram.JPG)
-
-### Persistence
 
 
 ### Non-functional Requirements
