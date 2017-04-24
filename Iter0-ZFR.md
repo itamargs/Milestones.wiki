@@ -47,8 +47,6 @@
 * Remove messages.
 * Logout successfully from the system.
 
-## Risk Management
-
 ## Meeting Summaries
 This meeting we distribute team members Roles, opened Progression board to track the project tasks.
 
