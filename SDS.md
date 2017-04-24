@@ -32,6 +32,7 @@
 ### DataBase Diagram / Persistence
 ![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/DB-Diagram.JPG)
 
+## Risk Management
 
 ### Non-functional Requirements
 * Admin create Users.
