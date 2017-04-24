@@ -6,4 +6,5 @@
 | 4 | Product not meets client requirements. | Scheduling monthly (or every 3 weeks) update time with the client in addition to the initial meeting. | scheduling special meeting with the client for examing whats the most important features he must have. And update the project schedule | 3 | 1 | 3 |
 | 5 | Sudden growth in requirements (Incorrect assessment of the difficulty to meets requirements) | anticipating the worst-case and heaviest-use scenarios in the designing stage. | Write the basic code for the app to meets requirement | 3 | 2 | 6 |
 | 6 | adding extra features which eventually will make the project last longer than expceted. | don't "getting over the head". add only must have features. | Stop the development of the "unnecessary" features in the moment of discovering them   | 2 | 1 | 2 |
-| 7 | Risk | Pre measurs | What if | Severity | Probability | Total risk |
+| 7 | Security won't meet the organization standards | implements well known security standards | Advice organization to use dedicated developer company for security propose | 3 | 1 | 3 |
+| 8 | EX's projects and docs prevents the team from starting the actual coding | One team member will start the codind and will not praticipate in the Team Ex projects. Thous team member will be updated about the Ex's | --- | 3 | 3 | 9 |
