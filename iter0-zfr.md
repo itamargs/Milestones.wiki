@@ -48,4 +48,4 @@
 
 ### Process, Methods & Tools
 
-## Next [Iter1-MVP-Main](https://github.com/itamargs/Milestones/wiki/Iter1-MVP-Main) Planning
+## Next [Iter1-MVP](https://github.com/itamargs/Milestones/wiki/Iter1-MVP) Planning
