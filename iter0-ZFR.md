@@ -12,7 +12,8 @@
 
 ## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and [boards](https://github.com/itamargs/Milestones/projects/1)
-#### Total Estimation
+
+[User Manual](https://github.com/itamargs/Milestones/wiki/User-Manual)
 
 ### Prototype Main Screen
 
