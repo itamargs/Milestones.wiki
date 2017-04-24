@@ -34,6 +34,9 @@
 
 
 ### Non-functional Requirements
+*Admin create Users.
+*Simple intuitive design.
+*Web platform.
 
 #### Security
 * the system is closed meaning only the Admin can Create new Users.
