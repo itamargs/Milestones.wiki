@@ -67,5 +67,5 @@ No Retrospective first iteration.
 * Hours report: a table of hours sorted by date.
 * Documents: the section which the user files will be upload to  .
 * Messages: the user will see the messages sent by the admin.
-*functionality will be added in future iterations 
+* functionality will be added in future iterations 
 * Different pages for admin and other users.
