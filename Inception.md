@@ -30,8 +30,16 @@
 
 _The core functions of the application is the time managments system with option to the superviser to approve the records._
 
-_Other features are extra._
+**_Features that will not be included:._**
 
+*Login via google
+
+**_Features that will CURRENTLY not be included:._**
+
+
+*User PM system
+
+*Auto send docs to the national insurance institute.
 
 ---
 
@@ -97,7 +105,7 @@ application.
 
 **6.)Product sharing :** https://github.com/itamargs/Milestones
 
-**7.)Coding Conventions:** HTML java script java 
+**7.)Coding Conventions:** HTML, java-Script, Java 
 
 **8.)Main component :**
 use case diagram : http://i.imgur.com/EgM2jUN.png
