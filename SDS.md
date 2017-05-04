@@ -56,5 +56,5 @@
 * the system use Login to enter your personal account.  
 
 ### Initial Test Plan
-* build a rough data-base with pre-entered test object to test the integration with the system.
-* after having a skeleton-struct of the web, test uploading and running from the server.
+* build a rough data-base(SQL,MangoDB etc) with pre-entered test object(Users, Work_Hours etc) to test the integration with the system(pull request, upload new data, queries).
+* after having a skeleton-struct of the web, test uploading USER Documents and running from the server.
