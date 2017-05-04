@@ -23,6 +23,10 @@
 
 ### Prototype Main Screen
 
+
+
+[[Link to prototype|https://gs2dabu.000webhostapp.com/tmp.html]]
+
 ![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/prototype.jpg)
 
 ## Sequence Diagram
