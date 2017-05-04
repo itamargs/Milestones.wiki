@@ -6,7 +6,7 @@
 * To divide tasks between the team members.
 * To create user stories and show diagrams so that we can see and implement the functionality of the system.
 * To be prepare to the next iteration.
-
+---
 ## Team Roles
 **Aviel Shmaryahu:** Scrum Master - Responsible for monitoring the product development process, ensuring that the development processes are performed as required. <br>
 **Yakir Amor:** Responsible for the database. <br>
@@ -16,12 +16,18 @@
 
 **_Besides of the primary team roles the team is dynamic. tasks will be executed via the issues system as needed_** 
 
+---
+
 ## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and [boards](https://github.com/itamargs/Milestones/projects/1)
 
-[User Manual](https://github.com/itamargs/Milestones/wiki/User-Manual)
 ---
-### Prototype
+
+## [User Manual](https://github.com/itamargs/Milestones/wiki/User-Manual)
+
+---
+
+## Prototype
 
 **_Prototype status:_**
 
@@ -41,8 +47,12 @@ the prototype includes the initial design.
 
 ![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/prototype.jpg)
 
+---
+
 ## Sequence Diagram
 ![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/SequenceDiagram1.jpg)
+
+---
 
 ## User Stories
 ### Admin:
@@ -65,11 +75,17 @@ the prototype includes the initial design.
 * Remove messages.
 * Logout successfully from the system.
 
+---
+
 ## Meeting Summaries
 This meeting we distribute team members Roles, opened Progression board to track the project tasks.
 
+---
+
 ## Retrospective
 No Retrospective first iteration.
+
+---
 
 ## Next [Iter1-MVP](https://github.com/itamargs/Milestones/wiki/Iter1-MVP) Planning
 
