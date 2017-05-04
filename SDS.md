@@ -43,7 +43,6 @@ The following diagram contains the physical components that are used in the appl
 
 ### Sequence Diagram
 - The following sequence diagrams show the interaction between different parts of the system while performing some functionalities.
-
 - The following diagram shows the interaction between the user, the login screen and the DB, while performing login/logout.
 
 ![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/SequenceDiagram1.jpg)
