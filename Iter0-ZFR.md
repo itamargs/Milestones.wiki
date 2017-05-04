@@ -14,6 +14,8 @@
 **Itamar Goldstein:** Responsible for the server side development and QA/testing. <br>
 **Ido Zaken:** Responsible for research and design. <br>
 
+**_Besides of the primary team roles the team is dynamic. tasks will be executed via the issues system as needed_** 
+
 ## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and [boards](https://github.com/itamargs/Milestones/projects/1)
 
