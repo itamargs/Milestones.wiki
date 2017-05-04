@@ -35,9 +35,9 @@ The following diagram contains the physical components that are used in the appl
 ![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/DeploymentDiagram1.jpg)
 
 ### Class Diagrams
--The main components of the application are users and hour system.
--The main classes of the application are Admin , users and the hour system .
--The following class diagram contains the attributes and methods of the classes and the shows the relations between the different classes.
+- The main components of the application are users and hour system.
+- The main classes of the application are Admin , users and the hour system .
+- The following class diagram contains the attributes and methods of the classes and the shows the relations between the different classes.
 
 ![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/classDiagram.jpg)
 
