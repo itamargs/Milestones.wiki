@@ -26,11 +26,11 @@
 ### Deployment Diagram
 The following diagram contains the physical components that are used in the application and the type of interfaces between them.
 
-- [The user is a student or soldier.]
-- [The browser is for the user (to use the application).]
-- [The client side is implemented by angular 2.]
-- [The server side is implemented by json.]
-- [The DB contains the code, SQL tables and any new project or comment, added by the users.]
+- The user is a student or soldier.
+- The browser is for the user (to use the application).
+- The client side is implemented by angular 2.
+- The server side is implemented by json.
+- The DB contains the code, SQL tables and any new project or comment, added by the users.
 
 ![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/DeploymentDiagram1.jpg)
 
