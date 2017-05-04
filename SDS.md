@@ -9,7 +9,7 @@
 
 page index:
 
-- 1.Deployment Diagrams:
+- 1 - Deployment Diagrams:
 The Uml modeling describe the physical components that are designed for our application and the type of interfaces between them.
 - 2.CRC Cards & Class/Object Diagrams:
 Design "Chart" with 4 "CRC Cards" for the main classes in our app, a list of responsibilities and their relationships and also UML diagram describing the main relationships between the departments.
