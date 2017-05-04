@@ -60,3 +60,8 @@ This meeting we distribute team members Roles, opened Progression board to track
 No Retrospective first iteration.
 
 ## Next [Iter1-MVP](https://github.com/itamargs/Milestones/wiki/Iter1-MVP) Planning
+
+In the next iteration we will create the following:
+> 1
+
+> 2
