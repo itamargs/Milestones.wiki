@@ -1,11 +1,32 @@
 # SDS - Software Design Specification
-[jjj](Deployment-Diagram)
+
 ## Introduction Document Goals
 * The purpose for this Document is to have a view of the architecture of our system.
 * In this Document will show (using uml diagrams) each component of the system and there interaction.
 * this Document is for internal use of the team. 
 * [SRS](https://github.com/itamargs/Milestones/blob/master/srs.pdf) on which we design our system.
 * In Summary will show uml diagrams of each part of the system and how each part ar connected and interact with each other.
+
+The document describe:
+
+Deployment Diagrams:
+The Uml modeling describe the physical components that are designed for our application and the type of interfaces between them.
+CRC Cards & Class/Object Diagrams:
+Design "Chart" with 4 "CRC Cards" for the main classes in our app, a list of responsibilities and their relationships and also UML diagram describing the main relationships between the departments.
+Sequence Diagrams:
+Describes the interaction between the different parts of the system it will help us understand the functionality of the system.
+Persistence
+Design of the database: Create Tables of data retention tables and write Queries in sql to manage the data
+Non-functional Requirements
+Describe how the system design meets the non-functional requirements.
+Risk Management
+Describe the risks we face in developing the application.
+Security
+Describe how to secure our app.
+Initial Test Plan (optional)
+Develop user documentation in Wiki
+Wireframes
+Describe what characteristics of the system are planned to be tested and why it is sufficient. Describe how these tests will be performed.
 ### Main Product Features & Capabilities
 |   | Feature              | Risk   | Description                                     |
 |---|:--------------------:|:------:|-------------------------------------------------|
