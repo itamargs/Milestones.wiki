@@ -61,9 +61,9 @@ No Retrospective first iteration.
 
 ## Next [Iter1-MVP](https://github.com/itamargs/Milestones/wiki/Iter1-MVP) Planning
 
-*creation and uploading the initial pages. Additionally
-*database prototype.
-*The main page: includes the menu of user/admin and the login screen.
+* creation and uploading the initial pages. Additionally
+* database prototype.
+* The main page: includes the menu of user/admin and the login screen.
 * Hours report: a table of hours sorted by date.
 * Documents: the section which the user files will be upload to  .
 * Messages: the user will see the messages sent by the admin.
