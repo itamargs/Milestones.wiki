@@ -13,8 +13,7 @@
 | 7 |    Update initial screens   |
 | 8 |    details 2nd use case   |
 
-Tasks following the SRS review
-(alternatively you can open issues at github and label them with SRS, we will soon learn about that)
+**Tasks following the SRS review:**
 
 | # | Assigned to | Status |
 |---|-------------|--------|
