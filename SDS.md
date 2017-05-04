@@ -48,6 +48,8 @@ The following diagram contains the physical components that are used in the appl
 ![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/SequenceDiagram1.jpg)
 
 ### CRC Diagram
+- The following CRC cards contain the main classes of the application: Admin, Student ,Soldier, hours system message system  and documents system.
+
 ![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/CRC%20diagram.jpg)
 
 ### DataBase Diagram / Persistence
