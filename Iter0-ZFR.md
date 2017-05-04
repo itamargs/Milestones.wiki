@@ -20,10 +20,22 @@
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and [boards](https://github.com/itamargs/Milestones/projects/1)
 
 [User Manual](https://github.com/itamargs/Milestones/wiki/User-Manual)
+---
+### Prototype
 
-### Prototype Main Screen
+**_Prototype status:_**
 
+the prototype includes the initial design.
 
+**it includes:**
+
+* login menu
+* user menu
+
+**it NOT includes:**
+
+* functionality
+* database
 
 [[Link to prototype|https://gs2dabu.000webhostapp.com/tmp.html]]
 
