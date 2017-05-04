@@ -61,7 +61,11 @@ No Retrospective first iteration.
 
 ## Next [Iter1-MVP](https://github.com/itamargs/Milestones/wiki/Iter1-MVP) Planning
 
-In the next iteration we will create the following:
-> 1
-
-> 2
+*creation and uploading the initial pages. Additionally
+*database prototype.
+*The main page: includes the menu of user/admin and the login screen.
+* Hours report: a table of hours sorted by date.
+* Documents: the section which the user files will be upload to  .
+* Messages: the user will see the messages sent by the admin.
+*functionality will be added in future iterations 
+* Different pages for admin and other users.
