@@ -1,5 +1,7 @@
-The SDS review summary should contain the following:
+**SDS review summary following:**
+
 **_Milestones_**
+
 * Problems that came up with the SDS
 
 | # | Issue |
