@@ -23,11 +23,17 @@
 ## UML Modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 
+### Deployment Diagram
+![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/DeploymentDiagram1.jpg)
+
 ### Class Diagrams
 ![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/classDiagram.jpg)
 
-### Sequence Diagrams
+### Sequence Diagram
 ![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/SequenceDiagram1.jpg)
+
+### CRC Diagram
+![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/CRC%20diagram.jpg)
 
 ### DataBase Diagram / Persistence
 ![alt text](https://github.com/itamargs/Milestones/blob/master/diagrams/DB-Diagram.JPG)
