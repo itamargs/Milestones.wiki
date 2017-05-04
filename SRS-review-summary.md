@@ -1,4 +1,4 @@
-**The SRS review summary:**
+**SRS review summary:**
 
 * Problems that came up with the SRS itself
 
