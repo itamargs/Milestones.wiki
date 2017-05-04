@@ -1,4 +1,4 @@
-**SDS review summary following:**
+**SDS review summary:**
 
 **_Milestones_**
 
