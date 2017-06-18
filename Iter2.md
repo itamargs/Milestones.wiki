@@ -20,7 +20,7 @@
 <h3>
 Relevant links
 <ul>
-<li><a href:"https://github.com/itamargs/Milestones/issues" target="_blank">issues</a></li>
-<li><a href:"https://github.com/itamargs/Milestones/projects/1" target="_blank">Project tasks management</a></li>
+<li><a href="https://github.com/itamargs/Milestones/issues" target="_blank">issues</a></li>
+<li><a href="https://github.com/itamargs/Milestones/projects/1" target="_blank">Project tasks management</a></li>
 </ul>
 </h3>
