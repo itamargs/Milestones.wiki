@@ -4,8 +4,8 @@
 <h1><b>Iteration Goals</b></h1>
 <h3><ul>
  <li>To finish gaps from the last iteration.</li>
- <li>-	To connect and to synchronize between the server the data base and the application.</li>
- <li>-	Bug fix.</li>
+ <li>To connect and to synchronize between the server the data base and the application.</li>
+ <li>Bug fix.</li>
 </ul></h3>
 <hr/>
 <h1><b>Team Roles</b></h1>
@@ -15,7 +15,7 @@
  <li>Ido: Administration and help to the others.</li>
 </ul></h3>
 <hr/>
-<h1><b>Task Management</b><h1>
+<h1><b>Task Management</b></h1>
 <h3>
 Relevant links
 <ul>
@@ -23,3 +23,4 @@ Relevant links
 <li><a href="https://github.com/itamargs/Milestones/projects/1" target="_blank">Project tasks management</a></li>
 </ul>
 </h3>
+<hr/>
