@@ -1,5 +1,5 @@
-<h1><b> Iteration 2 - Pages Funtionality</h1></b>
-<h3>In this iteration we will complete gaps from the previous iteration. Additionally we will create the pages functionality and create the database.</h3>
+<h1><b> Iteration 3 - Connection between server and app </h1></b>
+<h3>In this iteration we will connect between the server and the app and synchronize all system of the app.</h3>
 <hr/>
 <h1><b>Iteration Goals</b></h1>
 <h3><ul>
