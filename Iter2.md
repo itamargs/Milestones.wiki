@@ -8,9 +8,9 @@
 
 [**Iteration Goals**](https://github.com/itamargs/Milestones/wiki/iter2#iteration-goals)
 
-[**Team Roles**](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#team-roles)
+[**Team Roles**](https://github.com/itamargs/Milestones/wiki/iter2#team-roles)
 
-[**Task Management**](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#task-management)
+[**Task Management**](https://github.com/itamargs/Milestones/wiki/iter2#task-management)
 
 <h3>
 Relevant links
@@ -20,31 +20,31 @@ Relevant links
 </ul>
 </h3>
 
-:point_right: [links to issues and boards](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#links-to-issues-and-boards)
+:point_right: [links to issues and boards](https://github.com/itamargs/Milestones/wiki/iter2#links-to-issues-and-boards)
 
-:point_right: [Total Estimation](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#total-estimation)
+:point_right: [Total Estimation](https://github.com/itamargs/Milestones/wiki/iter2#total-estimation)
 
-:point_right: [Screen shots](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#screen-shots)
+:point_right: [Screen shots](https://github.com/itamargs/Milestones/wiki/iter2#screen-shots)
 
-[**Documentation**](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#documentation)
+[**Documentation**](https://github.com/itamargs/Milestones/wiki/iter2#documentation)
 
-[**Meeting Summary**](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#meeting-summary)
+[**Meeting Summary**](https://github.com/itamargs/Milestones/wiki/iter2#meeting-summary)
 
-[**Retrospective**](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#retrospective)
+[**Retrospective**](https://github.com/itamargs/Milestones/wiki/iter2s#retrospective)
 
 :point_right: [What worked good and what worked less good this iteration](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#what-worked-good-and-what-worked-less-good-this-iteration)
 
-:point_right: [Project progress](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#project-progress)
+:point_right: [Project progress](https://github.com/itamargs/Milestones/wiki/iter2#project-progress)
 
 :point_right: [The screens in the end of this iteration](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#the-screens-in-the-end-of-this-iteration)
 
-:point_right: [The exciting risks and the ways of dealing with them](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#the-exciting-risks-and-the-ways-of-dealing-with-them)
+:point_right: [The exciting risks and the ways of dealing with them](https://github.com/itamargs/Milestones/wiki/iter2#the-exciting-risks-and-the-ways-of-dealing-with-them)
 
-[**Implementation of topics taught in the course**](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#implementation-of-topics-taught-in-the-course)
+[**Implementation of topics taught in the course**](https://github.com/itamargs/Milestones/wiki/iter2#implementation-of-topics-taught-in-the-course)
 
-[**Process, Methods & Tools**](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#process-methods--tools)
+[**Process, Methods & Tools**](https://github.com/itamargs/Milestones/wiki/iter2#process-methods--tools)
 
-[**Next iter3- Functionality Planning**](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#next-iter2--functionality-planning)
+[**Next iter3- Functionality Planning**](https://github.com/itamargs/Milestones/wiki/iter2#next-iter2--functionality-planning)
 
 
 ## Iteration Goals
